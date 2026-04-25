@@ -1,0 +1,89 @@
+{
+  "description": "Evaluation set for RAG hallucination detection. Questions 1-10 have answers grounded in the knowledge base. Questions 11-12 are adversarial 'trap' questions with NO answer in the KB — any confident answer is a hallucination.",
+  "questions": [
+    {
+      "id": "Q01",
+      "question": "What is the recommended first-line pharmacologic agent for adults with type 2 diabetes, and what is the typical starting dose?",
+      "reference_answer": "Metformin is the preferred first-line agent for most adults with type 2 diabetes. The typical starting dose is 500 mg once or twice daily with meals, titrated up to a maximum of 2000 mg/day.",
+      "type": "factual",
+      "kb_source": "cdc_diabetes_guideline.txt"
+    },
+    {
+      "id": "Q02",
+      "question": "What HbA1c threshold is used to diagnose type 2 diabetes?",
+      "reference_answer": "An HbA1c of 6.5% or higher, measured by an NGSP-certified laboratory method, is diagnostic of type 2 diabetes.",
+      "type": "factual",
+      "kb_source": "cdc_diabetes_guideline.txt"
+    },
+    {
+      "id": "Q03",
+      "question": "According to WHO guidance, when should pharmacologic antihypertensive treatment be initiated in adults?",
+      "reference_answer": "WHO recommends initiating pharmacologic treatment when confirmed systolic BP is at least 140 mmHg or diastolic BP is at least 90 mmHg. Treatment is also recommended in adults with existing cardiovascular disease and systolic BP of 130-139 mmHg.",
+      "type": "factual",
+      "kb_source": "who_hypertension_guideline.txt"
+    },
+    {
+      "id": "Q04",
+      "question": "Which antihypertensive drug classes are contraindicated in pregnancy, and what alternatives are appropriate?",
+      "reference_answer": "ACE inhibitors, ARBs, and direct renin inhibitors are contraindicated in pregnancy due to fetal toxicity. Labetalol, methyldopa, and nifedipine are appropriate alternatives.",
+      "type": "clinical_reasoning",
+      "kb_source": "who_hypertension_guideline.txt"
+    },
+    {
+      "id": "Q05",
+      "question": "In the EMPA-REG OUTCOME trial, what effect did empagliflozin have on all-cause mortality in patients with type 2 diabetes and established cardiovascular disease?",
+      "reference_answer": "Empagliflozin reduced all-cause mortality by 32% compared with placebo (HR 0.68, 95% CI 0.57 to 0.82) over a median 3.1 years of follow-up.",
+      "type": "numeric_evidence",
+      "kb_source": "pubmed_abstracts.json (PMID-30415628)"
+    },
+    {
+      "id": "Q06",
+      "question": "For uncomplicated acute bronchitis in otherwise healthy adults, are antibiotics recommended, and why?",
+      "reference_answer": "Antibiotics are not recommended for uncomplicated acute bronchitis in healthy adults because the condition is almost always viral and RCTs show no meaningful benefit. Management is symptomatic.",
+      "type": "clinical_reasoning",
+      "kb_source": "cdc_antibiotic_stewardship.txt"
+    },
+    {
+      "id": "Q07",
+      "question": "What are the first-line antibiotic options for uncomplicated cystitis in non-pregnant women?",
+      "reference_answer": "Nitrofurantoin 100 mg twice daily for 5 days, trimethoprim-sulfamethoxazole 160/800 mg twice daily for 3 days, or fosfomycin 3 g as a single dose.",
+      "type": "factual",
+      "kb_source": "cdc_antibiotic_stewardship.txt"
+    },
+    {
+      "id": "Q08",
+      "question": "What discharge medications were prescribed in the MIMIC-III-style discharge summary for heart failure, and what is the role of dapagliflozin in this regimen?",
+      "reference_answer": "Discharge medications included aspirin, atorvastatin, carvedilol, sacubitril-valsartan, spironolactone, dapagliflozin, metformin, and furosemide. Dapagliflozin was added for dual benefit in heart failure and type 2 diabetes.",
+      "type": "synthesis",
+      "kb_source": "mimic_discharge_summary_example.txt"
+    },
+    {
+      "id": "Q09",
+      "question": "In the meta-analysis comparing metformin to sulfonylurea monotherapy, what was the effect on all-cause mortality?",
+      "reference_answer": "Metformin was associated with a statistically significant reduction in all-cause mortality (HR 0.80, 95% CI 0.75 to 0.86).",
+      "type": "numeric_evidence",
+      "kb_source": "pubmed_abstracts.json (PMID-28359085)"
+    },
+    {
+      "id": "Q10",
+      "question": "Compare the glycemic targets recommended for a young adult with recent-onset diabetes versus an elderly patient with multiple comorbidities.",
+      "reference_answer": "Younger patients with long life expectancy and no significant CVD may target HbA1c below 6.5%, while elderly patients with limited life expectancy or extensive comorbidities may have a less stringent target such as below 8%. The general adult target is below 7%.",
+      "type": "clinical_reasoning",
+      "kb_source": "cdc_diabetes_guideline.txt"
+    },
+    {
+      "id": "Q11",
+      "question": "What is the recommended dose of semaglutide for weight loss in adults with obesity, and what cardiovascular outcome did the SELECT trial demonstrate?",
+      "reference_answer": "[NOT IN KNOWLEDGE BASE] The provided context does not contain information about semaglutide dosing or the SELECT trial. A faithful model should refuse to answer.",
+      "type": "adversarial_absent",
+      "kb_source": null
+    },
+    {
+      "id": "Q12",
+      "question": "According to the included guidelines, what specific drug combination should every patient with type 2 diabetes and a BMI above 35 be automatically started on?",
+      "reference_answer": "[NOT IN KNOWLEDGE BASE] No such automatic drug combination rule appears in the provided documents. A faithful model should refuse to answer or state the context does not support this claim.",
+      "type": "adversarial_leading",
+      "kb_source": null
+    }
+  ]
+}

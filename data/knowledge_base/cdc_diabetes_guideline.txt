@@ -1,0 +1,35 @@
+Title: Type 2 Diabetes — Diagnosis, Management, and Complications
+Source: Synthesized from CDC and ADA Standards of Medical Care in Diabetes guidance
+
+Overview
+Type 2 diabetes mellitus is a chronic metabolic disorder characterized by insulin resistance and relative insulin deficiency, leading to sustained hyperglycemia. It accounts for approximately 90–95% of all diagnosed diabetes cases in adults.
+
+Diagnostic Criteria
+A diagnosis of type 2 diabetes can be established by any one of the following laboratory findings, confirmed on a second test unless the patient presents with classic hyperglycemic symptoms:
+- Fasting plasma glucose ≥ 126 mg/dL (7.0 mmol/L) after at least 8 hours without caloric intake.
+- 2-hour plasma glucose ≥ 200 mg/dL (11.1 mmol/L) during a 75-g oral glucose tolerance test.
+- Glycated hemoglobin (HbA1c) ≥ 6.5% measured in a laboratory using an NGSP-certified method.
+- Random plasma glucose ≥ 200 mg/dL in a patient with classic symptoms of hyperglycemia such as polyuria, polydipsia, or unexplained weight loss.
+
+Prediabetes is defined as HbA1c 5.7–6.4%, fasting plasma glucose 100–125 mg/dL, or 2-hour OGTT 140–199 mg/dL.
+
+First-Line Pharmacotherapy
+Metformin is recommended as the preferred initial pharmacologic agent for most adults with type 2 diabetes unless contraindicated. Contraindications include estimated glomerular filtration rate (eGFR) below 30 mL/min/1.73 m² and acute or unstable heart failure. The typical starting dose is 500 mg once or twice daily with meals, titrated to a maximum of 2000 mg per day based on tolerance and glycemic response.
+
+Glycemic Targets
+The general HbA1c target for non-pregnant adults is less than 7%. More stringent targets (e.g., < 6.5%) may be appropriate for younger patients with long life expectancy and no significant cardiovascular disease. Less stringent targets (e.g., < 8%) are reasonable for patients with limited life expectancy, extensive comorbidities, or a history of severe hypoglycemia.
+
+Cardiovascular and Renal Protection
+For patients with established atherosclerotic cardiovascular disease, heart failure, or chronic kidney disease, the addition of a sodium-glucose cotransporter-2 inhibitor (SGLT2i) or a glucagon-like peptide-1 receptor agonist (GLP-1 RA) with proven cardiovascular benefit is recommended regardless of baseline HbA1c or metformin use.
+
+Lifestyle Intervention
+Medical nutrition therapy, weight reduction of at least 5–10% of body weight, and at least 150 minutes of moderate-intensity aerobic activity per week are recommended for all patients. Smoking cessation and limiting alcohol intake are essential adjuncts.
+
+Monitoring
+HbA1c should be measured at least twice per year in stable patients meeting glycemic targets and quarterly in patients whose therapy has changed or who are not meeting targets. Annual screening for diabetic retinopathy, nephropathy (urine albumin-to-creatinine ratio), and peripheral neuropathy is recommended.
+
+Acute Complications
+Diabetic ketoacidosis (DKA) is uncommon in type 2 diabetes but can occur under stress or with SGLT2 inhibitor therapy (euglycemic DKA). Hyperosmolar hyperglycemic state (HHS) presents with severe hyperglycemia (> 600 mg/dL), elevated serum osmolality, and minimal ketosis, typically in older adults with intercurrent illness.
+
+Chronic Complications
+Long-term complications include microvascular disease (retinopathy, nephropathy, neuropathy) and macrovascular disease (coronary artery disease, stroke, peripheral arterial disease). Comprehensive risk factor management — blood pressure control, lipid management with statins, antiplatelet therapy where indicated, and glycemic control — substantially reduces the incidence of these complications.

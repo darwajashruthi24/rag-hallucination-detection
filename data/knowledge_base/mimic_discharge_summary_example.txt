@@ -1,0 +1,40 @@
+Title: De-Identified Discharge Summary Exemplar (MIMIC-III Style, Synthetic)
+Source: Illustrative discharge summary composed to mirror MIMIC-III structure; all patient data fabricated
+
+Admission Date: [redacted]   Discharge Date: [redacted]
+Service: Medicine
+
+Chief Complaint
+Shortness of breath.
+
+History of Present Illness
+The patient is a 68-year-old male with a history of type 2 diabetes, hypertension, and coronary artery disease status post percutaneous coronary intervention two years prior, who presented with three days of progressive exertional dyspnea, orthopnea requiring two additional pillows, and bilateral lower extremity edema. In the emergency department, the patient was found to be in decompensated heart failure with elevated B-type natriuretic peptide and pulmonary congestion on chest radiograph.
+
+Past Medical History
+- Type 2 diabetes mellitus (HbA1c 8.1% at most recent outpatient visit).
+- Hypertension.
+- Coronary artery disease status post drug-eluting stent placement to the left anterior descending artery.
+- Chronic kidney disease, stage 3a (baseline eGFR 52 mL/min/1.73 m²).
+
+Hospital Course
+The patient was admitted to a medicine service and treated with intravenous furosemide, initially 40 mg IV twice daily, with net diuresis of approximately 1.5 liters per day. Telemetry monitoring was unremarkable. Echocardiography demonstrated a left ventricular ejection fraction of 35%, consistent with heart failure with reduced ejection fraction (HFrEF). Guideline-directed medical therapy was optimized prior to discharge, including initiation of sacubitril–valsartan, continuation of carvedilol, and addition of spironolactone 25 mg daily. An SGLT2 inhibitor (dapagliflozin 10 mg daily) was added for both heart failure and diabetes benefit.
+
+Discharge Medications
+- Aspirin 81 mg daily.
+- Atorvastatin 40 mg nightly.
+- Carvedilol 12.5 mg twice daily.
+- Sacubitril–valsartan 49/51 mg twice daily.
+- Spironolactone 25 mg daily.
+- Dapagliflozin 10 mg daily.
+- Metformin 500 mg twice daily.
+- Furosemide 40 mg daily as maintenance diuretic.
+
+Discharge Instructions
+Daily weights; return to hospital if weight gain exceeds 2 kg in 48 hours or if dyspnea worsens. Low-sodium (< 2 g/day) diet. Fluid restriction of 1.5 L per day. Follow up with cardiology in one to two weeks and with primary care in two weeks. Basic metabolic panel in one week to reassess renal function and potassium given new neurohormonal therapies.
+
+Discharge Diagnoses
+1. Acute decompensated heart failure with reduced ejection fraction.
+2. Type 2 diabetes mellitus, poorly controlled.
+3. Chronic kidney disease, stage 3a.
+4. Coronary artery disease, stable.
+5. Essential hypertension.

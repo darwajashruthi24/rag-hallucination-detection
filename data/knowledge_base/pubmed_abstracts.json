@@ -1,0 +1,32 @@
+[
+  {
+    "id": "PMID-32031570",
+    "title": "Clinical characteristics of coronavirus disease 2019 in China",
+    "abstract": "A retrospective observational study of 1099 laboratory-confirmed COVID-19 patients from 552 hospitals in 30 provinces in China reported a median incubation period of 4 days (interquartile range 2 to 7). Fever was present on admission in 43.8% of patients and developed during hospitalization in 88.7%. Cough was reported by 67.8%. Lymphocytopenia was present in 83.2% of patients at admission. The primary composite endpoint of ICU admission, invasive ventilation, or death occurred in 6.1% of patients."
+  },
+  {
+    "id": "PMID-28359085",
+    "title": "Effect of metformin on all-cause mortality and major adverse cardiovascular events",
+    "abstract": "A systematic review and meta-analysis of 204 studies totaling 1,160,254 patients with type 2 diabetes evaluated the effect of metformin monotherapy compared with sulfonylurea monotherapy. Metformin was associated with a statistically significant reduction in all-cause mortality (hazard ratio 0.80, 95% confidence interval 0.75 to 0.86) and major adverse cardiovascular events (hazard ratio 0.82, 95% confidence interval 0.76 to 0.89). The benefit was consistent across subgroups stratified by age, sex, and baseline HbA1c."
+  },
+  {
+    "id": "PMID-30415629",
+    "title": "Dapagliflozin and cardiovascular outcomes in type 2 diabetes (DECLARE-TIMI 58)",
+    "abstract": "In a multicenter, double-blind randomized controlled trial, 17,160 patients with type 2 diabetes who had or were at risk for atherosclerotic cardiovascular disease were randomized to receive dapagliflozin 10 mg daily or placebo. Over a median follow-up of 4.2 years, dapagliflozin did not reduce the primary safety endpoint of MACE (major adverse cardiovascular events) significantly but did reduce the composite of cardiovascular death or hospitalization for heart failure (hazard ratio 0.83, 95% CI 0.73 to 0.95). The rate of diabetic ketoacidosis was higher with dapagliflozin (0.3% vs 0.1%)."
+  },
+  {
+    "id": "PMID-33264556",
+    "title": "Safety and efficacy of the BNT162b2 mRNA COVID-19 vaccine",
+    "abstract": "A phase 3, placebo-controlled, observer-blinded trial enrolled 43,548 participants aged 16 years or older. Of these, 21,720 received two doses of BNT162b2 and 21,728 received placebo, 21 days apart. The vaccine was 95% effective in preventing symptomatic COVID-19 (95% credible interval 90.3 to 97.6). Safety over a median of 2 months was similar to that of other viral vaccines, with short-term injection-site pain, fatigue, and headache being the most common reactogenicity."
+  },
+  {
+    "id": "PMID-30415628",
+    "title": "Empagliflozin, cardiovascular outcomes, and mortality in type 2 diabetes (EMPA-REG OUTCOME)",
+    "abstract": "In a randomized, double-blind, placebo-controlled trial, 7,020 patients with type 2 diabetes and established cardiovascular disease were assigned to empagliflozin (10 mg or 25 mg) or placebo in addition to standard care. Over a median 3.1 years of follow-up, empagliflozin reduced the primary composite outcome of cardiovascular death, nonfatal MI, or nonfatal stroke (hazard ratio 0.86, 95% CI 0.74 to 0.99). All-cause mortality was reduced by 32% (HR 0.68, 95% CI 0.57 to 0.82), and hospitalization for heart failure by 35%."
+  },
+  {
+    "id": "PMID-25317743",
+    "title": "A systematic review of statin therapy for primary prevention",
+    "abstract": "A meta-analysis of 19 randomized controlled trials including 71,344 participants without prior cardiovascular disease evaluated statin therapy versus placebo or usual care. Statin therapy reduced all-cause mortality by 14% (RR 0.86, 95% CI 0.79 to 0.94) and major vascular events by 25% (RR 0.75, 95% CI 0.70 to 0.81). The number needed to treat to prevent one major vascular event over 5 years was approximately 50 for individuals at moderate cardiovascular risk."
+  }
+]

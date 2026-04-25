@@ -1,0 +1,2 @@
+# This file exists so the results/ directory is tracked by git.
+# Experiment outputs land here when you run `python src/analyze_results.py`.

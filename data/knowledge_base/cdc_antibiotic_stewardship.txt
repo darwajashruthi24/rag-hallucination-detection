@@ -1,0 +1,23 @@
+Title: Outpatient Antibiotic Stewardship — CDC Core Elements for Adult Acute Respiratory Infections
+Source: Synthesized from CDC Core Elements of Outpatient Antibiotic Stewardship
+
+Scope
+Acute respiratory tract infections account for the majority of antibiotic prescriptions issued in U.S. outpatient settings. Approximately 30% of outpatient antibiotic prescriptions in the United States have been estimated to be unnecessary, most commonly for viral upper respiratory infections.
+
+Acute Bronchitis in Otherwise Healthy Adults
+Uncomplicated acute bronchitis in adults without chronic lung disease is almost always viral. Antibiotics are not recommended because randomized trials have shown no meaningful benefit in symptom duration or severity, and they expose patients to adverse drug effects and drive antimicrobial resistance. Symptomatic management with rest, hydration, and over-the-counter analgesics is appropriate.
+
+Acute Rhinosinusitis
+Most cases of acute rhinosinusitis in adults are viral and self-limited. Antibiotics are indicated only when one of the following is present: symptoms persisting for more than 10 days without improvement; severe symptoms at onset (high fever ≥ 39 °C with purulent nasal discharge for 3–4 consecutive days); or a "double-worsening" pattern in which initially improving symptoms acutely worsen after 5–6 days. First-line therapy is amoxicillin–clavulanate; doxycycline is an appropriate alternative for patients with penicillin allergy.
+
+Acute Pharyngitis
+Acute pharyngitis should be treated with antibiotics only when group A streptococcal infection is confirmed, typically by a positive rapid antigen detection test or throat culture. The Centor or McIsaac criteria help identify patients who warrant testing. Penicillin V or amoxicillin for 10 days is first-line therapy; a first-generation cephalosporin or clindamycin is appropriate for patients with penicillin allergy.
+
+Community-Acquired Pneumonia
+Outpatient adults with community-acquired pneumonia and no comorbidities can be treated empirically with amoxicillin, doxycycline, or a macrolide (in regions with pneumococcal macrolide resistance < 25%). Patients with comorbidities (chronic heart, lung, liver, or renal disease; diabetes; alcoholism; malignancy; asplenia) should receive a respiratory fluoroquinolone or a beta-lactam plus a macrolide.
+
+Urinary Tract Infections
+Uncomplicated cystitis in non-pregnant women is commonly treated with nitrofurantoin 100 mg twice daily for 5 days, trimethoprim–sulfamethoxazole 160/800 mg twice daily for 3 days, or fosfomycin 3 g as a single dose. Fluoroquinolones should be reserved for situations in which no alternative is appropriate because of concerns about adverse effects and resistance.
+
+Stewardship Core Elements
+The CDC Core Elements for outpatient antibiotic stewardship emphasize commitment from clinic leadership, action to implement at least one policy or practice change, tracking and reporting of antibiotic prescribing, and education of both clinicians and patients. Communication training that helps clinicians address patient expectations for antibiotics reduces inappropriate prescribing without harming patient satisfaction.

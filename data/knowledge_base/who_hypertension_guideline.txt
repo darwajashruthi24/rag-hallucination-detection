@@ -1,0 +1,32 @@
+Title: Hypertension — WHO Guideline for the Pharmacological Treatment of Adults
+Source: Synthesized from WHO 2021 Guideline for the Pharmacological Treatment of Hypertension
+
+Definition and Classification
+Hypertension is defined as persistently elevated blood pressure: systolic blood pressure ≥ 140 mmHg and/or diastolic blood pressure ≥ 90 mmHg, measured on at least two separate occasions in a clinical setting. Hypertensive urgency is a systolic pressure ≥ 180 mmHg or diastolic ≥ 120 mmHg without signs of end-organ damage; hypertensive emergency is the same blood pressure range accompanied by acute target-organ damage (e.g., encephalopathy, pulmonary edema, acute kidney injury, aortic dissection).
+
+When to Start Pharmacologic Treatment
+WHO recommends initiating pharmacologic antihypertensive treatment in adults with confirmed systolic blood pressure ≥ 140 mmHg or diastolic blood pressure ≥ 90 mmHg. Treatment is also recommended for adults with existing cardiovascular disease and systolic blood pressure 130–139 mmHg.
+
+Blood Pressure Targets
+The recommended target blood pressure for adults treated for hypertension is less than 140/90 mmHg. For patients with established cardiovascular disease, a target of less than 130/80 mmHg is suggested where it can be achieved safely.
+
+First-Line Agents
+WHO recommends any of the following classes as first-line treatment for uncomplicated hypertension in adults:
+- Thiazide or thiazide-like diuretics (e.g., hydrochlorothiazide, chlorthalidone, indapamide).
+- Angiotensin-converting enzyme (ACE) inhibitors (e.g., enalapril, lisinopril).
+- Angiotensin II receptor blockers (ARBs) (e.g., losartan, telmisartan).
+- Long-acting dihydropyridine calcium channel blockers (e.g., amlodipine).
+
+Beta-blockers are not recommended as first-line monotherapy for uncomplicated hypertension but remain appropriate for patients with concurrent indications such as ischemic heart disease, heart failure with reduced ejection fraction, or certain arrhythmias.
+
+Combination Therapy
+WHO suggests initiating combination therapy, preferably as a single-pill combination, for adults whose blood pressure is ≥ 20/10 mmHg above their target. Typical initial combinations pair an ACE inhibitor or ARB with either a calcium channel blocker or a thiazide-like diuretic. ACE inhibitors and ARBs should not be combined with each other because of increased risk of hyperkalemia and acute kidney injury without additional benefit.
+
+Monitoring Frequency
+After initiation or change of antihypertensive therapy, WHO recommends follow-up within one month to assess adherence, side effects, and blood pressure response. Stable patients at target should be reviewed at least annually.
+
+Lifestyle Recommendations
+All patients with hypertension should be counseled on reducing dietary sodium to less than 2 g per day, increasing potassium intake through fresh fruits and vegetables where no contraindication exists, maintaining a healthy body weight, engaging in at least 150 minutes of moderate-intensity physical activity per week, limiting alcohol intake, and avoiding tobacco.
+
+Pregnancy Considerations
+ACE inhibitors, ARBs, and direct renin inhibitors are contraindicated during pregnancy due to fetal toxicity, including renal dysfunction and oligohydramnios. Labetalol, methyldopa, and nifedipine are considered appropriate options in pregnancy-associated hypertension.
